@@ -20,7 +20,7 @@
 | Preview & Info |
 | :---: |
 | <img src="./images/Project_Nayuta.gif" width="600"> |
-| <br>**개발 기간 :** `2026.05 ~ 진행중`<br><br> **인원 :** `1명`<br><br> **사용 기술 :** `UE5`, `C++`, `Steam OSS`<br><br> **Repository :** [링크](https://github.com/1frbottom/UE5_Project_Nayuta)<br><br> **유튜브 :** [링크](https://youtu.be/VkQyTnjKNqA)<br><br> |
+| <br>**개발 기간 :** `2026.05 ~ 진행중`<br><br> **인원 :** `1명`<br><br> **사용 기술 :** `C++`, `UE5`, `Steam OSS`<br><br> **Repo :** [링크](https://github.com/1frbottom/UE5_Project_Nayuta)<br><br> **Youtube :** [링크](https://youtu.be/VkQyTnjKNqA)<br><br> |
 
 #### 핵심 기여
 1. 대규모 몬스터 처리 구조<br><br>
@@ -63,7 +63,7 @@
 >**프로파일링 :**
 >
 >- 2026.08 (클라, [영상](https://youtu.be/UQ7nFVs-mc0)) : `100`마리 `7.46ms` → `800`마리 `30.84ms`, GPU `5.24` → `6.13ms`로 유지 → 병목은 게임 스레드.<br><br>
->- 2026.11 (Unreal Insights, [캡처](./images/Host(PC)_2_20261129.png)) : 게임 스레드의 `60%`가 몬스터 Tick, 그중 `70%`가 이동(캡슐 Sweep, 오버랩 갱신 등). 약 `1,000`마리까지 송신 평균 `5.4KB/s`.<br><br>
+>- 2026.11 (Unreal Insights, [캡처](./images/Host(PC)_2_20261129.png)) : 게임 스레드의 `61%`가 몬스터 Tick, 그중 `70%`가 이동(캡슐 Sweep, 오버랩 갱신 등). 약 `1,000`마리까지 송신 평균 `5.4KB/s`.<br><br>
 >- 2026.12 (Unreal Insights, [캡처](./images/Host(PC)_2_20261213.png)) : 회전을 이동 Sweep에 합쳐 몬스터 Tick당 이동 호출 `2.76` → `1.95`회(`−29%`), Tick당 시간은 `36.3` → `37.0µs`로 변화 없음 → 비용은 호출 수가 아닌 Sweep·오버랩 자체. 최적화 진행중.
 <br><br>
 
@@ -105,7 +105,7 @@
 
 | Info |
 | :---: |
-| <br>**개발 기간 :** `2026.12 ~ 진행중`<br><br> **인원 :** `1명`<br><br> **사용 기술 :** `C++`, `DX11`, `Winsock(IOCP)`, `Win32 API`<br><br> |
+| <br>**개발 기간 :** `2026.12 ~ 진행중`<br><br> **인원 :** `1명`<br><br> **사용 기술 :** `C++`, `DX11`, `Winsock(IOCP)`, `Win32 API`<br><br> **Repo :** [링크](https://github.com/1frbottom/ProjectKobeni)<br><br> **Youtube :** <br><br> |
 
 #### 구현 내용
 1. DX11 렌더링<br><br>
@@ -128,7 +128,7 @@
 | Preview & Info |
 | :---: |
 | <img src="./images/Horror.gif" width="600"> |
-| <br>**개발 기간 :** `2025.03 ~ 2025.09`<br><br> **인원 :** `2명` ( 1 Designer, **`1 Programmer`** )<br><br> **사용 기술 :** `UE5`, `C++`<br><br> **Repository :** [링크](https://github.com/1frbottom/UE5_Horror)<br><br> **유튜브 :** [링크](https://youtu.be/4RwZF5kehHY)<br><br> |
+| <br>**개발 기간 :** `2025.03 ~ 2025.09`<br><br> **인원 :** `2명` ( 1 Designer, **`1 Programmer`** )<br><br> **사용 기술 :** `UE5`, `C++`<br><br> **Repo :** [링크](https://github.com/1frbottom/UE5_Horror)<br><br> **Youtube :** [링크](https://youtu.be/4RwZF5kehHY)<br><br> |
 
 #### 핵심 기여
 1. 인터페이스 기반 상호작용 시스템<br><br>
@@ -177,7 +177,7 @@
 | Preview & Info |
 | :---: |
 | <img src="./images/DigitalTwin_PipeLine.gif" width="600"> |
-| <br>**개발 기간 :** `2025.09 ~ 2025.12`<br><br>**인원 :** `4명` ( **`2 Backend`**, 2 Frontend )<br><br> **사용 기술 :** `Python`, `Kafka`, `Spark`, <br>`PostgreSQL`, `Docker`, `UE5` <br><br> **Repository :** [링크](https://github.com/1frbottom/DigitalTwin_PipeLine)<br><br> **유튜브 :** [링크](https://youtu.be/kguMl6Y8WFU)<br><br> |
+| <br>**개발 기간 :** `2025.09 ~ 2025.12`<br><br>**인원 :** `4명` ( **`2 Backend`**, 2 Frontend )<br><br> **사용 기술 :** `Python`, `Kafka`, `Spark`, <br>`PostgreSQL`, `Docker`, `UE5` <br><br> **Repo :** [링크](https://github.com/1frbottom/DigitalTwin_PipeLine)<br><br> **Youtube :** [링크](https://youtu.be/kguMl6Y8WFU)<br><br> |
 
 #### 핵심 기여
 1. 프로젝트 인프라 구축<br><br>
