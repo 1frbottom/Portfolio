@@ -1,0 +1,22 @@
+# Claude
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# OS
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Editor
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# Temp / Backup
+*.tmp
+*.bak
+*.orig
+*~
