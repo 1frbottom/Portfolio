@@ -221,6 +221,8 @@
 <hr>
 
 ## 📄 Other Projects
+* **[C_OS_Simulator](https://github.com/1frbottom/C-OS-Simulator):** 순수 C 기반 듀얼 cpu 스케줄러, 2-level demand paging, Inode 파일시스템 시뮬레이터
+
 * **[UN6_VR_ZombieDefense](https://github.com/1frbottom/UN6_VR_ZombieDefense):** 유니티, 메타 SDK 사용 간단 VR 디펜스 fps 게임
 
 * **[Java_LibGDX_JumpKingLike](https://github.com/1frbottom/Java_LibGDX_JumpKingLike):** 자바 LibGDX 사용 간단 2d 점프킹류 게임
