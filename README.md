@@ -46,16 +46,16 @@
 >**원인 분석:**
 >
 >- 매 스폰 `SpawnActor()` → 할당/GC 부하.<br><br>
->- 이동 Sweep, 피격 오버랩, 체력바 위젯이 마릿수에 비례.<br><br>
->- `ReplicateMovement`로 트랜스폼을 전부 동기화하며 대역폭 포화.
+>- 피격 오버랩, 체력바 위젯이 마릿수에 비례.<br><br>
+>- `ReplicateMovement`로 트랜스폼을 전부 동기화하며 송신량이 마릿수에 비례.
 >
 ><br><br>
 >
 >**해결 과정:**
 >
->- 1차 (2026.05): 풀링, 이동 Sweep OFF, 공격은 distance로 판정, 체력바는 Material CPD로 교체.<br><br>
+>- 1차 (2026.05): 오브젝트풀 사용, 공격은 distance로 판정, 체력바는 Material CPD로 교체.<br><br>
 >- 2차 (2026.06): 이동 복제 OFF, 활성화 시 시드-타겟-스폰 위치만 복제해 각 머신이 직접 계산. `NetDormancy`, `NetCullDistance` 적용.<br><br>
->- 3차 (2026.08): 경사-계단 대응 전용 `UPawnMovementComponent`(바닥은 라인 트레이스, 수평 이동만 Sweep), `ShouldTick()`으로 틱 차단.<br><br>
+>- 3차 (2026.08): 경사-계단 대응 전용 `UPawnMovementComponent`(바닥 감지는 라인 트레이스, 이동 충돌은 Sweep), ShouldTick()으로 틱 차단.<br><br>
 >- 4차 (2026.11): 머신마다 몬스터가 밀려난 위치가 달라지는 문제 → 캡슐은 고정, 메시만 밀려 보이게 변경.
 >
 ><br><br>
